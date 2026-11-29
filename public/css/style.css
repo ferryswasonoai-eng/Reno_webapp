@@ -107,9 +107,19 @@ button { font-family: inherit; cursor: pointer; }
 /* ---------- Promo strip ---------- */
 .promo-strip { display: flex; gap: 14px; overflow-x: auto; padding: 22px 0; }
 .promo-card {
+  position: relative; overflow: hidden; text-decoration: none; cursor: pointer;
   min-width: 300px; border-radius: var(--radius); padding: 20px; color: #fff;
-  display: flex; flex-direction: column; gap: 8px; min-height: 130px; justify-content: flex-end;
+  display: flex; flex-direction: column; gap: 8px; min-height: 150px; justify-content: flex-end;
+  background: url("../images/services/renovasi-total-2.jpg") center/cover no-repeat, var(--tint);
+  transition: transform .2s, box-shadow .2s;
 }
+.promo-card::before {
+  content: ""; position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(135deg, var(--tint) 0%, color-mix(in srgb, var(--tint) 65%, transparent) 100%);
+}
+.promo-card > * { position: relative; z-index: 1; }
+.promo-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.22); }
+.promo-card:hover .cta { background: rgba(255,255,255,0.3); }
 .promo-card h4 { margin: 0; font-size: 16px; font-weight: 800; }
 .promo-card p { margin: 0; font-size: 12.5px; opacity: 0.9; }
 .promo-card .cta {

@@ -14,11 +14,11 @@ async function loadPromos() {
   document.getElementById("promo-strip").innerHTML = promos
     .map(
       (p) => `
-    <div class="promo-card" style="background:${p.bg}">
+    <a class="promo-card" href="${p.href}" ${p.href.startsWith("http") ? 'target="_blank" rel="noopener"' : ""} style="--tint:${p.bg}">
       <h4>${p.title}</h4>
       <p>${p.subtitle}</p>
       <span class="cta">${p.cta} &rarr;</span>
-    </div>`
+    </a>`
     )
     .join("");
 }

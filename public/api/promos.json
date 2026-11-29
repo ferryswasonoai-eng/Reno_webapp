@@ -4,20 +4,23 @@
   "title": "Survei Lokasi Gratis Bulan Ini",
   "subtitle": "Untuk renovasi dapur & kamar mandi, tanpa biaya survei",
   "cta": "Ajukan Estimasi",
-  "bg": "#145A32"
+  "bg": "#145A32",
+  "href": "/estimasi.html"
  },
  {
   "id": 2,
   "title": "150+ Proyek Selesai Sejak 2018",
   "subtitle": "Dikerjakan tim berpengalaman dengan garansi tertulis",
   "cta": "Lihat Portofolio",
-  "bg": "#8A3B12"
+  "bg": "#8A3B12",
+  "href": "/portofolio.html"
  },
  {
   "id": 3,
   "title": "Cicilan 0% hingga 6 Bulan",
   "subtitle": "Untuk proyek renovasi di atas Rp 15 juta lewat mitra pembiayaan",
   "cta": "Pelajari",
-  "bg": "#1B2A4A"
+  "bg": "#1B2A4A",
+  "href": "https://wa.me/62811725511?text=Halo%20RenovBSD%2C%20saya%20mau%20tanya%20soal%20cicilan%200%25%20untuk%20proyek%20renovasi"
  }
 ]
