@@ -55,9 +55,9 @@ function portfolioCardHtml(p) {
     <div class="portfolio-body">
       <span class="portfolio-cat">${p.category}</span>
       <div class="portfolio-title">${p.title}</div>
-      <div class="portfolio-meta">📍 ${p.location} &middot; ⏱️ ${p.duration}</div>
+      ${p.location || p.duration ? `<div class="portfolio-meta">${[p.location ? "📍 " + p.location : "", p.duration ? "⏱️ " + p.duration : ""].filter(Boolean).join(" &middot; ")}</div>` : ""}
       <div class="portfolio-desc">${p.desc}</div>
-      <div class="portfolio-budget">Estimasi biaya: <b>${p.budget}</b></div>
+      ${p.budget ? `<div class="portfolio-budget">Estimasi biaya: <b>${p.budget}</b></div>` : ""}
     </div>
   </div>`;
 }

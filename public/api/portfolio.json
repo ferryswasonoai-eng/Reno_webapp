@@ -145,5 +145,44 @@
    "Tahan Lama",
    "Nyaman & Fungsional"
   ]
+ },
+ {
+  "id": "pf008",
+  "title": "Pemasangan Wall Moulding Interior",
+  "category": "Cat & Finishing",
+  "desc": "Pemasangan wall moulding panel kayu vertikal sebagai aksen dinding interior, dipasang rapi mengikuti area AC dan stop kontak.",
+  "media": [
+   {
+    "type": "image",
+    "src": "wall-moulding-1.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-2.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-3.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-4.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-5.jpg"
+   }
+  ],
+  "concept": "Aksen dinding dari panel kayu vertikal (wall moulding) yang memberi kesan hangat pada ruangan bernuansa putih dan abu, tanpa mengubah struktur dinding.",
+  "scope": [
+   "Wall Moulding",
+   "Aksen Dinding Interior",
+   "Finishing Rapi"
+  ],
+  "benefits": [
+   "Tampilan Hangat & Modern",
+   "Pemasangan Cepat",
+   "Mudah Dirawat"
+  ]
  }
 ]
