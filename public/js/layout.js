@@ -6,7 +6,7 @@ function renderHeader() {
   return `
   <div class="topbar">
     <div class="container">
-      <span>📍 Melayani area Tangerang & sekitarnya</span>
+      <span>📍 Melayani area BSD, Tangerang dan sekitarnya</span>
       <span id="topbar-contact"></span>
     </div>
   </div>
