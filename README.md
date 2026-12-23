@@ -1,4 +1,4 @@
-# RenovBSD — Company Profile (static)
+# Renov BSI — Company Profile (static)
 
 Situs statis, di-host di Cloudflare Pages.
 

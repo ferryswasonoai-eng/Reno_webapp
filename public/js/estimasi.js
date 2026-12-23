@@ -58,7 +58,7 @@ document.getElementById("estimate-form").addEventListener("submit", async (e) =>
   const notes = document.getElementById("f-notes").value || "-";
 
   const message =
-    `Halo RenovBSD, saya ingin ajukan estimasi renovasi:\n\n` +
+    `Halo Renov BSI, saya ingin ajukan estimasi renovasi:\n\n` +
     `Nama: ${name}\n` +
     `No. HP: ${phone}\n` +
     `Jenis Layanan: ${getServiceName(serviceId)}\n` +

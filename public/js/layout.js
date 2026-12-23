@@ -15,7 +15,7 @@ function renderHeader() {
     <div class="container">
       <a href="/" class="logo">
         <span class="logo-img-wrap">
-          <img src="images/logo-renovbsd.png" alt="RenovBSD" class="logo-img" />
+          <img src="images/logo-renovbsi.png" alt="Renov BSI" class="logo-img" />
         </span>
       </a>
       <nav class="main-nav">
@@ -37,7 +37,7 @@ function renderFooter() {
   <footer class="footer">
     <div class="container">
       <div>
-        <h5>RenovBSD</h5>
+        <h5>Renov BSI</h5>
         <p id="footer-tagline"></p>
         <p id="footer-address"></p>
       </div>
@@ -56,7 +56,7 @@ function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      © 2026 RenovBSD. Website perusahaan renovasi properti.
+      © 2026 Renov BSI. Website perusahaan renovasi properti.
     </div>
   </footer>
   `;
@@ -305,11 +305,11 @@ async function mountLayout() {
     emailEl.href = "mailto:" + COMPANY.email;
     document.getElementById("footer-wa").href = buildWaLink(
       COMPANY.whatsapp,
-      "Halo RenovBSD, saya ingin tanya-tanya soal renovasi rumah."
+      "Halo Renov BSI, saya ingin tanya-tanya soal renovasi rumah."
     );
     document.getElementById("wa-float").href = buildWaLink(
       COMPANY.whatsapp,
-      "Halo RenovBSD, saya ingin tanya-tanya soal renovasi rumah."
+      "Halo Renov BSI, saya ingin tanya-tanya soal renovasi rumah."
     );
   } catch (e) {
     console.error("Gagal memuat data perusahaan", e);
