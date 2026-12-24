@@ -1,13 +1,3 @@
-async function loadHeroStats() {
-  const res = await fetch("/api/company.json");
-  const c = await res.json();
-  document.getElementById("hero-stats").innerHTML = `
-    <div class="hero-stat"><div class="num">${c.yearsExperience}+</div><div class="label">Tahun Pengalaman</div></div>
-    <div class="hero-stat"><div class="num">${c.projectsCompleted}+</div><div class="label">Proyek Selesai</div></div>
-    <div class="hero-stat"><div class="num">${c.serviceAreas.length}</div><div class="label">Area Layanan</div></div>
-  `;
-}
-
 async function loadPromos() {
   const res = await fetch("/api/promos.json");
   const promos = await res.json();
@@ -99,7 +89,6 @@ async function loadTestimonials() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  loadHeroStats();
   loadPromos();
   loadServices();
   loadPortfolio();

@@ -98,11 +98,6 @@ button { font-family: inherit; cursor: pointer; }
 .hero-main h1 { font-size: 36px; line-height: 1.2; margin: 0 0 14px; font-weight: 800; letter-spacing: -0.02em; }
 .hero-main p { font-size: 15px; opacity: 0.9; max-width: 480px; margin: 0 0 22px; line-height: 1.6; }
 .hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
-.hero-stats {
-  display: flex; gap: 28px; margin-top: 30px; flex-wrap: wrap;
-}
-.hero-stat .num { font-size: 26px; font-weight: 800; }
-.hero-stat .label { font-size: 12px; opacity: 0.85; }
 
 /* ---------- Promo strip ---------- */
 .promo-strip { display: flex; gap: 14px; overflow-x: auto; padding: 22px 0; }
