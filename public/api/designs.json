@@ -1,0 +1,10 @@
+[
+  {
+    "id": "contoh",
+    "title": "Contoh (Ilustrasi): Ruang Keluarga",
+    "note": "Contoh tampilan halaman. Bukan proyek pelanggan.",
+    "sketch": [{ "src": "sketsa.svg", "caption": "Ilustrasi sketsa denah, ukuran contoh" }],
+    "proposed": [],
+    "final": []
+  }
+]

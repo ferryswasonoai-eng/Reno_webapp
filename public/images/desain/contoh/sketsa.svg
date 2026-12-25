@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none" stroke="#1E2323" stroke-width="3" font-family="sans-serif" font-size="16">
+<rect width="600" height="420" fill="#fff" stroke="none"/>
+<path d="M80 60H520V340H330M270 340H80V60"/>
+<path d="M270 340A60 60 0 0 1 330 280V340" stroke-width="1.5"/>
+<path d="M220 60H380" stroke="#fff" stroke-width="5"/><path d="M220 55H380M220 65H380" stroke-width="1.5"/>
+<rect x="110" y="140" width="70" height="140"/><rect x="230" y="175" width="90" height="70"/><rect x="480" y="130" width="25" height="160"/>
+<g fill="#1E2323" stroke="none" text-anchor="middle"><text x="145" y="215">Sofa</text><text x="275" y="215">Meja</text><text x="455" y="215">TV</text><text x="300" y="40">5,0 m</text><text x="45" y="205">3,2 m</text><text x="300" y="390">ILUSTRASI</text></g>
+</svg>
