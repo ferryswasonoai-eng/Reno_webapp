@@ -1,10 +1,20 @@
 [
   {
     "id": "contoh",
-    "title": "Contoh (Ilustrasi): Ruang Keluarga",
+    "title": "Contoh (Ilustrasi): Rumah 2 Kamar",
     "note": "Contoh tampilan halaman. Bukan proyek pelanggan.",
-    "sketch": [{ "src": "sketsa.svg", "caption": "Ilustrasi sketsa denah, ukuran contoh" }],
-    "proposed": [],
+    "sketch": [
+      {
+        "src": "denah.png",
+        "caption": "Ilustrasi denah 2D dari Planner 3D"
+      }
+    ],
+    "proposed": [
+      {
+        "src": "usulan-3d.jpg",
+        "caption": "Ilustrasi render 3D (Blender) dari denah di atas"
+      }
+    ],
     "final": []
   }
 ]

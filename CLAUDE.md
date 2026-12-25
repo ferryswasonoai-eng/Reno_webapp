@@ -31,6 +31,7 @@ public/
 ## Usulan desain (sketsa 2D → 3D)
 - Halaman per calon pelanggan: `desain.html?id=<id>` (tidak ada di menu, `noindex`; bukan proteksi, siapa pun yang punya link bisa membuka).
 - Data di `public/api/designs.json` (`sketch`, `proposed`, `final`: daftar `{src, caption}`); gambar di `public/images/desain/<id>/`.
+- `planner.html` (tidak ada di menu): jiplak sketsa → 3D di browser (three.js, `js/vendor/`) → ekspor PNG / skrip Blender. Geometri di `js/planner-model.js` dipakai keduanya. Render: `blender -b -P planner.py -- --out render.png` (diuji dengan modul `bpy` 5.3.1).
 - Alur: foto sketsa + ukuran → model Blender → render perspektif → `proposed` → revisi/persetujuan via WhatsApp → `final`.
 - Jangan tulis nama, alamat, atau kontak pelanggan; pakai `id` acak (file JSON bisa dibaca publik). Render bukan foto proyek; jangan masukkan ke portofolio.
 
