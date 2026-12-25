@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Planner Desain 3D — Renov BSI</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+<script type="importmap">{ "imports": { "three": "/js/vendor/three.module.min.js" } }</script>
+<style>
+  .pl-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:10px; }
+  .pl-bar button, .pl-bar select, .pl-bar input[type=number], .pl-bar .file { font:inherit; font-size:13px; padding:7px 12px; border:1px solid var(--line); border-radius:var(--radius); background:var(--card); cursor:pointer; }
+  .pl-bar button.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .pl-bar input[type=number] { width:84px; cursor:text; }
+  .pl-bar label { font-size:13px; }
+  .pl-bar .file input { display:none; }
+  .pl-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .pl-grid > div { min-width:0; }
+  #plan2d { width:100%; border:1px solid var(--line); border-radius:var(--radius); touch-action:none; display:block; }
+  #stage3d { width:100%; aspect-ratio:5/4; border-radius:var(--radius); overflow:hidden; background:#4a505a; color:#fff; }
+  #stage3d canvas { width:100%; height:100%; display:block; touch-action:none; }
+  [hidden] { display:none !important; }
+  @media (max-width: 900px) { .pl-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<div id="app-header"></div>
+<main class="container" style="padding-top:24px; padding-bottom:40px;">
+  <div class="section-head"><div>
+    <h2>Planner Desain Visual 3D</h2>
+    <p class="subtitle">Unggah foto sketsa, jiplak ruangannya, lalu lihat hasil 3D. Hasil adalah ilustrasi desain.</p>
+  </div></div>
+
+  <div class="pl-bar">
+    <label class="file">📷 Unggah sketsa<input type="file" id="sketch" accept="image/*" /></label>
+    <label>Lebar foto <input type="number" id="underlayW" value="10" min="1" max="100" step="0.1" /> m</label>
+    <button id="sample">Muat contoh</button>
+    <button id="clear">Baru</button>
+    <label class="file">Buka denah<input type="file" id="open" accept=".json" /></label>
+    <button id="save">Simpan denah</button>
+  </div>
+
+  <div class="pl-grid">
+    <div>
+      <div class="pl-bar">
+        <button data-tool="select">Pilih</button>
+        <button data-tool="room">Ruangan</button><select id="roomType" aria-label="Jenis ruangan"></select>
+        <button data-tool="door">Pintu</button>
+        <button data-tool="window">Jendela</button>
+        <button data-tool="furniture">Furnitur</button><select id="furnType" aria-label="Jenis furnitur"></select>
+        <button id="undo">↶ Urungkan</button>
+      </div>
+      <canvas id="plan2d" width="800" height="640"></canvas>
+      <p class="subtitle" id="hint"></p>
+      <div class="pl-bar" id="selTools" hidden>
+        <span id="roomProps" hidden><label>Lebar <input type="number" id="selW" step="0.1" /></label> <label>Panjang <input type="number" id="selD" step="0.1" /></label></span>
+        <button id="rotate">⟳ Putar</button>
+        <button id="delete">Hapus</button>
+      </div>
+    </div>
+    <div>
+      <div class="pl-bar">
+        <button data-view="iso">Isometrik</button>
+        <button data-view="top">Denah atas</button>
+        <button data-view="eye">Mata manusia</button>
+        <label>Potongan dinding <input type="range" id="cut" min="0.3" max="2.8" step="0.1" value="1.6" /></label>
+      </div>
+      <div id="stage3d"></div>
+      <div class="pl-bar" style="margin-top:10px;">
+        <button id="png">⬇ Gambar PNG</button>
+        <button id="blender">⬇ Skrip Blender (render realistik)</button>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="app-footer"></div>
+
+<script src="/js/layout.js"></script>
+<script type="module" src="/js/planner.js"></script>
+</body>
+</html>

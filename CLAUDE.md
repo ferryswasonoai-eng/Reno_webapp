@@ -28,6 +28,13 @@ public/
 - Entri portofolio: field `location`, `duration`, `budget` **opsional** (kartu menyembunyikannya jika kosong). Deep link popup: `portofolio.html?project=<id>` (mis. `pf008`).
 - Kartu promo di beranda adalah `<a class="promo-card">` dengan background hero + overlay `--tint`; href dari `promos.json`.
 
+## Usulan desain (sketsa 2D → 3D)
+- Halaman per calon pelanggan: `desain.html?id=<id>` (tidak ada di menu, `noindex`; bukan proteksi, siapa pun yang punya link bisa membuka).
+- Data di `public/api/designs.json` (`sketch`, `proposed`, `final`: daftar `{src, caption}`); gambar di `public/images/desain/<id>/`.
+- `planner.html` (tidak ada di menu): jiplak sketsa → 3D di browser (three.js, `js/vendor/`) → ekspor PNG / skrip Blender. Geometri di `js/planner-model.js` dipakai keduanya. Render: `blender -b -P planner.py -- --out render.png` (diuji dengan modul `bpy` 5.3.1).
+- Alur: foto sketsa + ukuran → model Blender → render perspektif → `proposed` → revisi/persetujuan via WhatsApp → `final`.
+- Jangan tulis nama, alamat, atau kontak pelanggan; pakai `id` acak (file JSON bisa dibaca publik). Render bukan foto proyek; jangan masukkan ke portofolio.
+
 ## Deploy dan Git
 - Cloudflare Pages terhubung ke repo ini: production branch `main`, automatic deployments aktif, **Build command kosong**, **Build output directory `public`**. Setiap push ke `main` otomatis ter-deploy; cek hasil di Cloudflare → Workers & Pages → reno-webapp → Deployments.
 - Proyek Cloudflare ini ada di akun Cloudflare yang berbeda dari akun yang tersambung ke konektor Claude, jadi status build tidak bisa dibaca dari sesi Claude; minta Ferry mengirim screenshot Deployments jika perlu.
