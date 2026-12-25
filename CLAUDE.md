@@ -48,7 +48,7 @@ Sudah selesai dan ter-push:
 - Watermark kecil "Infinix HOT" pada foto Renovasi Fasad 3 Lantai belum dihapus (sudah ditawarkan).
 - `pf008`: lokasi, durasi, biaya belum diisi (tidak diketahui; jangan dikarang).
 - Foto wall moulding memuat benda insidental (kotak botol air di foto 3, plat nomor unit di foto 5); blur jika klien keberatan.
-- Statistik 8+ / 150+ masih tampil di halaman Tentang Kami; belum diputuskan dihapus.
+- Klaim "150 proyek" sudah dihapus dari Tentang Kami (tahun berdiri 2018 tetap tampil); "150+" masih ada di subjudul `portofolio.html`.
 - Di luar situs (tindakan Ferry): ganti nama/handle Instagram `@renovbsd`, Google Business Profile, hashtag `#renovbsd` di caption lama, opsional domain sendiri (mis. renovbsi.id).
 - Aset marketing yang pernah dibuat di luar repo: IG Story flyer 1080×1920 ("Bocor, retak, kusam? Beresin sekarang."), 6 post Instagram (akun `renovbsd`, lewat Windsor.ai), draf Threads (belum diposting; Threads belum tersambung ke Windsor).
 
