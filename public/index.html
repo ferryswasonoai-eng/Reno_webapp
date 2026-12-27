@@ -25,7 +25,8 @@
     <div class="hero-bg-overlay"></div>
   </div>
   <div class="container hero-content">
-    <h1>Renovasi Rumah Anda,<br />Cepat, Rapi, Terukur.</h1>
+    <p class="eyebrow">Melayani BSD, Tangerang dan sekitarnya</p>
+    <h1>Renovasi Rumah Anda, <span>Cepat, Rapi, Terukur.</span></h1>
     <p>Dari perbaikan kecil sampai renovasi total — dapatkan estimasi biaya dalam hitungan menit, dikerjakan tim berpengalaman dengan garansi tertulis.</p>
     <div class="hero-cta-row">
       <a class="btn" href="/estimasi.html">Dapatkan Estimasi Cepat &rarr;</a>
@@ -36,11 +37,56 @@
 
 <main class="container">
 
+  <nav class="feature-bar" aria-label="Keunggulan">
+    <a href="/estimasi.html"><img src="images/icons/icon-clock.svg" alt="" />Estimasi Cepat</a>
+    <a href="/tentang.html#legalitas"><img src="images/icons/icon-shield.svg" alt="" />Garansi Tertulis</a>
+    <a href="/tentang.html#legalitas"><img src="images/icons/icon-team.svg" alt="" />Tim Berpengalaman</a>
+    <a href="/tentang.html#legalitas"><img src="images/icons/icon-payment.svg" alt="" />Pembayaran Bertahap</a>
+    <a href="/tentang.html#legalitas"><img src="images/icons/icon-document.svg" alt="" />Badan Usaha Terdaftar</a>
+  </nav>
+
+  <section class="featured">
+    <div>
+      <p class="eyebrow">Portofolio Pilihan</p>
+      <h2 class="big-title">Temukan Inspirasi Renovasi Rumah Anda</h2>
+      <p class="lead">Sebagian proyek yang sudah kami selesaikan.</p>
+      <a class="btn" href="/portofolio.html">Lihat Semua &rarr;</a>
+    </div>
+    <div class="portfolio-grid" id="portfolio-grid"></div>
+  </section>
+
+  <section class="split">
+    <div class="split-photo"><img src="images/services/renovasi-dapur-total.jpg" alt="Pengerjaan dapur Renov BSI" /></div>
+    <div>
+      <p class="eyebrow">Kenapa Renov BSI</p>
+      <h2 class="big-title">Renovasi Tanpa Was-was</h2>
+      <p class="lead">Biaya jelas di awal, pekerjaan bergaransi, dan progress yang bisa Anda pantau.</p>
+      <div class="why-grid">
+        <a class="why-card" href="/estimasi.html">
+          <img class="why-icon" src="images/icons/icon-clock.svg" alt="" />
+          <h4>Estimasi Cepat</h4>
+          <p>Gambaran biaya dalam hitungan menit, lanjut ke tim kami via WhatsApp.</p>
+        </a>
+        <a class="why-card" href="/tentang.html#legalitas">
+          <img class="why-icon" src="images/icons/icon-shield.svg" alt="" />
+          <h4>Garansi Tertulis</h4>
+          <p>Setiap pekerjaan disertai garansi jelas, bukan janji lisan.</p>
+        </a>
+        <a class="why-card" href="https://wa.me/62811725511?text=Halo%20Renov%20BSI%2C%20saya%20mau%20tanya%20soal%20progress%20pengerjaan" target="_blank" rel="noopener">
+          <img class="why-icon" src="images/icons/icon-camera.svg" alt="" />
+          <h4>Progress Terpantau</h4>
+          <p>Update foto &amp; laporan berkala selama pengerjaan.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <div class="promo-strip" id="promo-strip"></div>
 
   <section class="section">
     <div class="section-head">
       <div>
+        <p class="eyebrow">Layanan</p>
         <h2>Layanan Kami</h2>
         <p class="subtitle">Pilih jenis renovasi yang Anda butuhkan</p>
       </div>
@@ -50,34 +96,13 @@
   </section>
 
   <section class="section">
-    <div class="section-head">
+    <div class="area-band">
       <div>
-        <h2>Portofolio Terbaru</h2>
-        <p class="subtitle">Sebagian proyek yang sudah kami selesaikan</p>
+        <p class="eyebrow">Area Layanan</p>
+        <h2 class="big-title">Dekat dengan Rumah Anda</h2>
+        <p class="lead">Melayani BSD, Tangerang dan sekitarnya.</p>
       </div>
-      <a class="link" href="/portofolio.html">Lihat semua &rarr;</a>
-    </div>
-    <div class="portfolio-grid" id="portfolio-grid"></div>
-  </section>
-
-  <section class="section">
-    <div class="section-head"><h2>Kenapa Pilih Renov BSI</h2></div>
-    <div class="why-grid">
-      <a class="why-card" href="/estimasi.html">
-        <img class="why-icon" src="images/icons/icon-clock.svg" alt="Estimasi Cepat" />
-        <h4>Estimasi Cepat</h4>
-        <p>Dapatkan gambaran biaya renovasi dalam hitungan menit, langsung terhubung ke tim kami via WhatsApp.</p>
-      </a>
-      <a class="why-card" href="/tentang.html#legalitas">
-        <img class="why-icon" src="images/icons/icon-shield.svg" alt="Garansi Tertulis" />
-        <h4>Garansi Tertulis</h4>
-        <p>Setiap pekerjaan disertai garansi jelas, bukan janji lisan — ketenangan pikiran untuk Anda.</p>
-      </a>
-      <a class="why-card" href="https://wa.me/62811725511?text=Halo%20Renov%20BSI%2C%20saya%20mau%20tanya%20soal%20progress%20pengerjaan" target="_blank" rel="noopener">
-        <img class="why-icon" src="images/icons/icon-camera.svg" alt="Progress Terpantau" />
-        <h4>Progress Terpantau</h4>
-        <p>Update foto & laporan progress berkala selama pengerjaan, tidak perlu was-was menunggu tanpa kabar.</p>
-      </a>
+      <ul id="home-areas"></ul>
     </div>
   </section>
 
@@ -86,14 +111,23 @@
     <div class="testi-grid" id="testi-grid"></div>
   </section>
 
-  <section class="section">
-    <div class="cta-banner">
-      <div>
-        <h3>Siap mulai renovasi rumah Anda?</h3>
-        <p>Isi form estimasi cepat, kami balas via WhatsApp dalam 1x24 jam.</p>
+  <section class="inquiry">
+    <div>
+      <p class="eyebrow">Hubungi Kami</p>
+      <h2 class="big-title">Jadwalkan Konsultasi Renovasi</h2>
+      <p class="lead">Ceritakan kebutuhan Anda, kami balas via WhatsApp dalam 1x24 jam.</p>
+      <div class="inquiry-contacts">
+        <a href="https://wa.me/62811725511" target="_blank" rel="noopener">💬 WhatsApp 0811-7255-11</a>
+        <a href="mailto:renovbsi@gmail.com">✉️ renovbsi@gmail.com</a>
       </div>
-      <a class="btn-white" href="/estimasi.html">Ajukan Estimasi Sekarang &rarr;</a>
     </div>
+    <form id="inquiry-form">
+      <h3>Kirim Pertanyaan</h3>
+      <input name="nama" placeholder="Nama Anda" required aria-label="Nama" />
+      <input name="telp" type="tel" placeholder="Nomor telepon" required aria-label="Nomor telepon" />
+      <select name="layanan" id="inquiry-service" aria-label="Layanan yang diminati"><option value="">Layanan yang diminati</option></select>
+      <button class="btn" type="submit">Kirim via WhatsApp &rarr;</button>
+    </form>
   </section>
 
 </main>

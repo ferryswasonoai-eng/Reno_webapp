@@ -33,6 +33,7 @@ async function loadServices() {
   const res = await fetch("/api/services.json");
   const services = await res.json();
   document.getElementById("service-grid").innerHTML = services.slice(0, 3).map(serviceCardHtml).join("");
+  services.forEach((x) => document.getElementById("inquiry-service").add(new Option(x.name)));
 }
 
 function portfolioCardHtml(p) {
@@ -88,7 +89,25 @@ async function loadTestimonials() {
   document.getElementById("testi-grid").innerHTML = testimonials.map(testiCardHtml).join("");
 }
 
+async function loadAreas() {
+  const res = await fetch("/api/company.json");
+  const c = await res.json();
+  document.getElementById("home-areas").innerHTML = c.serviceAreas.map((a) => `<li>📍 ${a}</li>`).join("");
+}
+
+// Form tidak menyimpan data; isinya dibuka sebagai pesan WhatsApp.
+function initInquiry() {
+  document.getElementById("inquiry-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const text = `Halo Renov BSI, saya ${f.get("nama")} (${f.get("telp")}). Saya ingin konsultasi${f.get("layanan") ? " soal " + f.get("layanan") : ""}.`;
+    window.open(buildWaLink("62811725511", text), "_blank", "noopener");
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  loadAreas();
+  initInquiry();
   loadPromos();
   loadServices();
   loadPortfolio();
