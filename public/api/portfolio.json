@@ -1,5 +1,85 @@
 [
  {
+  "id": "pf007",
+  "title": "Renovasi Fasad Rumah 3 Lantai Modern",
+  "category": "Renovasi Total",
+  "location": "BSD City",
+  "duration": "4 bulan",
+  "budget": "Rp 250 - 300 juta",
+  "desc": "Renovasi fasad rumah 3 lantai bergaya modern minimalis dengan layout dua kolom, palet warna putih-abu muda-gold, dan ornamen dekoratif custom.",
+  "media": [
+   {
+    "type": "image",
+    "src": "rumah-3lantai-depan.jpg"
+   },
+   {
+    "type": "image",
+    "src": "rumah-3lantai-samping.jpg"
+   },
+   {
+    "type": "image",
+    "src": "rumah-3lantai-carport.jpg"
+   },
+   {
+    "type": "image",
+    "src": "rumah-3lantai-carport-2.jpg"
+   }
+  ],
+  "concept": "Fasad rumah sebagai visual utama dengan layout dua kolom, warna putih–abu muda–gold, serta gaya minimalis profesional.",
+  "scope": [
+   "Pekerjaan Fasad",
+   "Ornamen Dekoratif",
+   "Jendela & Bukaan",
+   "Balkon",
+   "Area Carport"
+  ],
+  "benefits": [
+   "Modern Minimalis",
+   "Estetika Mewah",
+   "Tahan Lama",
+   "Nyaman & Fungsional"
+  ]
+ },
+ {
+  "id": "pf008",
+  "title": "Pemasangan Wall Moulding Interior",
+  "category": "Cat & Finishing",
+  "desc": "Pemasangan wall moulding panel kayu vertikal sebagai aksen dinding interior, dipasang rapi mengikuti area AC dan stop kontak.",
+  "media": [
+   {
+    "type": "image",
+    "src": "wall-moulding-1.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-2.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-3.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-4.jpg"
+   },
+   {
+    "type": "image",
+    "src": "wall-moulding-5.jpg"
+   }
+  ],
+  "concept": "Aksen dinding dari panel kayu vertikal (wall moulding) yang memberi kesan hangat pada ruangan bernuansa putih dan abu, tanpa mengubah struktur dinding.",
+  "scope": [
+   "Wall Moulding",
+   "Aksen Dinding Interior",
+   "Finishing Rapi"
+  ],
+  "benefits": [
+   "Tampilan Hangat & Modern",
+   "Pemasangan Cepat",
+   "Mudah Dirawat"
+  ]
+ },
+ {
   "id": "pf001",
   "title": "Renovasi Dapur Modern",
   "category": "Dapur",
@@ -103,86 +183,6 @@
     "type": "image",
     "src": "taman-eksterior.jpg"
    }
-  ]
- },
- {
-  "id": "pf007",
-  "title": "Renovasi Fasad Rumah 3 Lantai Modern",
-  "category": "Renovasi Total",
-  "location": "BSD City",
-  "duration": "4 bulan",
-  "budget": "Rp 250 - 300 juta",
-  "desc": "Renovasi fasad rumah 3 lantai bergaya modern minimalis dengan layout dua kolom, palet warna putih-abu muda-gold, dan ornamen dekoratif custom.",
-  "media": [
-   {
-    "type": "image",
-    "src": "rumah-3lantai-depan.jpg"
-   },
-   {
-    "type": "image",
-    "src": "rumah-3lantai-samping.jpg"
-   },
-   {
-    "type": "image",
-    "src": "rumah-3lantai-carport.jpg"
-   },
-   {
-    "type": "image",
-    "src": "rumah-3lantai-carport-2.jpg"
-   }
-  ],
-  "concept": "Fasad rumah sebagai visual utama dengan layout dua kolom, warna putih–abu muda–gold, serta gaya minimalis profesional.",
-  "scope": [
-   "Pekerjaan Fasad",
-   "Ornamen Dekoratif",
-   "Jendela & Bukaan",
-   "Balkon",
-   "Area Carport"
-  ],
-  "benefits": [
-   "Modern Minimalis",
-   "Estetika Mewah",
-   "Tahan Lama",
-   "Nyaman & Fungsional"
-  ]
- },
- {
-  "id": "pf008",
-  "title": "Pemasangan Wall Moulding Interior",
-  "category": "Cat & Finishing",
-  "desc": "Pemasangan wall moulding panel kayu vertikal sebagai aksen dinding interior, dipasang rapi mengikuti area AC dan stop kontak.",
-  "media": [
-   {
-    "type": "image",
-    "src": "wall-moulding-1.jpg"
-   },
-   {
-    "type": "image",
-    "src": "wall-moulding-2.jpg"
-   },
-   {
-    "type": "image",
-    "src": "wall-moulding-3.jpg"
-   },
-   {
-    "type": "image",
-    "src": "wall-moulding-4.jpg"
-   },
-   {
-    "type": "image",
-    "src": "wall-moulding-5.jpg"
-   }
-  ],
-  "concept": "Aksen dinding dari panel kayu vertikal (wall moulding) yang memberi kesan hangat pada ruangan bernuansa putih dan abu, tanpa mengubah struktur dinding.",
-  "scope": [
-   "Wall Moulding",
-   "Aksen Dinding Interior",
-   "Finishing Rapi"
-  ],
-  "benefits": [
-   "Tampilan Hangat & Modern",
-   "Pemasangan Cepat",
-   "Mudah Dirawat"
   ]
  }
 ]
